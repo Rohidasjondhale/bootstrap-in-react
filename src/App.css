@@ -1,0 +1,70 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.login-container {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f1f5f9;
+  padding: 40px 15px;
+}
+
+.login-card {
+  border: none;
+  border-radius: 15px;
+}
+
+.login-card .form-control {
+  padding: 12px;
+  border-radius: 8px;
+}
+
+.login-card .form-control:focus {
+  box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.15);
+}
+
+.login-card .btn {
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.footer {
+  margin-top: auto;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .login-container {
+    padding: 30px 15px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .login-card .card-body {
+    padding: 25px 20px !important;
+  }
+
+  .login-card h2 {
+    font-size: 24px;
+  }
+
+  .login-card .form-label,
+  .login-card .form-check-label {
+    font-size: 14px;
+  }
+
+  .footer {
+    font-size: 13px;
+  }
+}
